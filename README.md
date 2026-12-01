@@ -25,9 +25,7 @@
 
 <h3 align="center"><samp>featured projects</samp></h3>
 
-- [**thesis-work**](https://github.com/Iwanttohavegoodsleep/thesis-work) — Undergraduate thesis code, with Lars Joseph C. Lumang, for complaint detection in Cebuano-English code-switched food-delivery reviews. The study reports mean macro-F1 of 93.42% for XLM-R, 91.80% for RoBERTa-ceb-cased, and 89.38% for TF-IDF + logistic regression, on 3,257 labeled reviews.
-- [**cebuano-code-switched-annotator**](https://github.com/Iwanttohavegoodsleep/cebuano-code-switched-annotator) — Next.js app where two annotators label Cebuano-English food-delivery reviews independently, and a third reviewer resolves disagreements.
-- [**cebuano-english-review-dataset**](https://github.com/Iwanttohavegoodsleep/cebuano-english-review-dataset) — Working release of 3,566 Foodpanda reviews selected as likely Cebuano-English code-switched text and labeled by one annotator, not the final thesis corpus.
+- [**thesis-work**](https://github.com/Iwanttohavegoodsleep/thesis-work) — Undergraduate thesis code for complaint detection in Cebuano-English code-switched food-delivery reviews. The study reports mean macro-F1 of 93.42% for XLM-R, 91.80% for RoBERTa-ceb-cased, and 89.38% for TF-IDF + logistic regression, on 3,257 labeled reviews.
 - [**manga-shelf**](https://github.com/Iwanttohavegoodsleep/manga-shelf) — C# and ASP.NET Core Razor Pages app that saves manga from the AniList API in SQLite and searches that collection by title, creator, or genre.
 - [**Hubas**](https://github.com/watsonjph/MangoSpace) — NASA Space Apps 2026 project by Team MangoSpace (I contributed) that follows the 2026 wet season in Cebu and Bohol with NASA-ISRO NISAR radar data ([live site](https://hubas.vercel.app)).
 

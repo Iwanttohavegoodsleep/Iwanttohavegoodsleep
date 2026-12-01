@@ -1,17 +1,17 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/snowy-night-wide.png" />
-    <img src="./assets/snowy-night-wide.gif" width="100%" alt="A quiet snowy path at night, with falling snow under a street lamp." />
+    <img src="./assets/snowy-night-wide.gif" width="100%" alt="A quiet snowy alley at night, with falling snow and warm street lamps." />
   </picture>
-  <img src="./assets/handle-glow.svg" width="100%" alt="Iwanttohavegoodsleep — Python / C# / NLP" />
+  <img src="./assets/handle-glow.svg" width="100%" alt="Iwanttohavegoodsleep — Python / C# / TypeScript" />
 </p>
 
 <p align="center">
   <samp>
     Hi, I'm Jose Romualdo M. Bibera.<br />
     CS student at the University of San Carlos (USC) in Cebu, Philippines.<br />
-    I focus on NLP and full-stack work, and I'm open to remote roles.<br />
-    <a href="https://iwanttohavegoodsleep.github.io">Portfolio</a>
+    I work with Python, C#, TypeScript, and related tools, and I'm open to remote roles.<br />
+    <a href="https://iwanttohavegoodsleep.github.io">Portfolio</a> · <a href="https://www.linkedin.com/in/jose-romualdo-bibera-41244b436">LinkedIn</a>
   </samp>
 </p>
 
@@ -25,9 +25,9 @@
 
 <h3 align="center"><samp>featured projects</samp></h3>
 
-- [**thesis-work**](https://github.com/Iwanttohavegoodsleep/thesis-work) — Undergraduate thesis code for complaint detection in Cebuano-English code-switched food-delivery reviews. The study reports mean macro-F1 of 93.42% for XLM-R, 91.80% for RoBERTa-ceb-cased, and 89.38% for TF-IDF + logistic regression, on 3,257 labeled reviews.
+- [**thesis-work**](https://github.com/Iwanttohavegoodsleep/thesis-work) — Undergraduate thesis code for complaint detection in Cebuano-English code-switched food-delivery reviews. Across 3,257 labeled reviews, the study reports mean macro-F1 scores of 93.42% for XLM-R, 91.80% for RoBERTa-ceb-cased, and 89.38% for TF-IDF + logistic regression.
 - [**manga-shelf**](https://github.com/Iwanttohavegoodsleep/manga-shelf) — C# and ASP.NET Core Razor Pages app that saves manga from the AniList API in SQLite and searches that collection by title, creator, or genre.
-- [**Hubas**](https://github.com/watsonjph/MangoSpace) — NASA Space Apps 2026 project by Team MangoSpace (I contributed) that follows the 2026 wet season in Cebu and Bohol with NASA-ISRO NISAR radar data ([live site](https://hubas.vercel.app)).
+- [**Hubas**](https://github.com/watsonjph/MangoSpace) — I contributed to Team MangoSpace’s NASA Space Apps 2026 project, which follows the 2026 wet season in Cebu and Bohol using NASA-ISRO NISAR radar data ([live site](https://hubas.vercel.app)).
 
 <img src="./assets/scanline.svg" width="100%" alt="" />
 

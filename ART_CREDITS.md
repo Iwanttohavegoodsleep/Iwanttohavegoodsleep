@@ -1,5 +1,5 @@
 # Banner source
 
-The current banner was converted from the account owner's uploaded file `cu25mrownzfh1.mp4`.
+[Winter, Snow, Alley](https://pixabay.com/videos/winter-snow-alley-street-lights-165662/) by Joe Hackney (Joe_hackney), via Pixabay. The [Pixabay Content License](https://pixabay.com/service/license-summary/) allows free use without attribution.
 
-The original artist and original publication link were not included with the upload. No authorship or reuse license is claimed here. The clip was cropped to a horizontal view, resized to 768 × 512 pixels and converted to a looping GIF; the PNG is a static fallback for reduced motion. No generated imagery was added.
+The video was cropped to a 1000 × 312 banner and converted to a looping GIF. The PNG is a static fallback for reduced motion.

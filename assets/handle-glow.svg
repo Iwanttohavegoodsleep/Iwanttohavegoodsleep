@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130" role="img" aria-labelledby="title desc">
 <title id="title">Iwanttohavegoodsleep</title><desc id="desc">Animated cyan and amber lettering with a blinking terminal cursor.</desc>
+<!-- Plate matches the dark page these colors were drawn for, so light mode stays readable. -->
+<rect width="1000" height="130" fill="#0d1117"/>
 <defs>
 <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#76e3f4"/><stop offset=".48" stop-color="#f0ded1"/><stop offset="1" stop-color="#ffb86b"/></linearGradient>
 <linearGradient id="edge"><stop stop-color="#0d1117" stop-opacity="0"/><stop offset=".5" stop-color="#4f8ca6"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient>

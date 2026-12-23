@@ -11,7 +11,7 @@
     Hi, I'm Jose Romualdo M. Bibera.<br />
     CS student at the University of San Carlos (USC) in Cebu, Philippines.<br />
     I work with Python, C#, TypeScript, and related tools, and I'm open to remote roles.<br />
-    <a href="https://iwanttohavegoodsleep.github.io">Portfolio</a> · <a href="https://www.linkedin.com/in/jose-romualdo-bibera-41244b436">LinkedIn</a>
+    <a href="https://bibera.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/jose-romualdo-bibera-41244b436">LinkedIn</a>
   </samp>
 </p>
 

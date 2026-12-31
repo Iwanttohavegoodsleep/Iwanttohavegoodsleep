@@ -1,63 +1,59 @@
-<p align="center">
-  <img src="./assets/banner.png" width="100%" alt="A quiet dark room at night: a girl at her laptop, city lights behind the window." />
+<div align="left">
+<img src="https://readme-typing-svg.demolab.com/?font=Cutive+Mono&pause=1000&color=5B7FA6&vCenter=true&width=520&lines=hey%2C%20i%27m%20jose%3Bwelcome%20to%20my%20corner%20of%20github" alt="hey, i'm jose — welcome to my corner of github" />
+</div>
+
+**Jose Romualdo M. Bibera** · [`@Iwanttohavegoodsleep`](https://github.com/Iwanttohavegoodsleep)
+
+<img align="right" src="https://komarev.com/ghpvc/?username=Iwanttohavegoodsleep&color=5B7FA6&style=for-the-badge&label=profile+views" alt="profile views" />
+
+<p>
+<img align="right" src="assets/pic_main.jpg" width="330" alt="sketch" />
+
+```
+jose@github
+-------------------------
+🏫 CS student @ University of San Carlos, Cebu
+🌱 open to remote roles & internships
+💫 languages: JavaScript · TypeScript · C# · Python
+🎵 currently vibing to: nightcall — kavinsky
+📫 josebibera12345@gmail.com
+```
 </p>
 
-<p align="center">
-  <img src="./assets/handle-glow.svg" width="100%" alt="Iwanttohavegoodsleep — Python / C# / TypeScript" />
-</p>
+<br clear="right" />
 
-<p align="center">
-  <samp>
-    Hi, I'm Jose Romualdo M. Bibera.<br />
-    CS student at the University of San Carlos (USC) in Cebu, Philippines.<br />
-    I work with Python, C#, TypeScript, and related tools, and I'm open to remote roles.<br />
-    <a href="https://bibera.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/jose-romualdo-bibera-41244b436">LinkedIn</a>
-  </samp>
-</p>
+## 📊 stats
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jose-romualdo-bibera-41244b436"><img src="https://img.shields.io/badge/LinkedIn-connect-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=linkedin&logoColor=76e3f4" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/PhilNITS-FE_passer-2b6a8a?style=flat-square&labelColor=0b0b0b" alt="PhilNITS FE passer" />
-  <a href="https://github.com/watsonjph/MangoSpace"><img src="https://img.shields.io/badge/NASA_Space_Apps-Team_MangoSpace-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=rocket&logoColor=76e3f4" alt="NASA Space Apps — Team MangoSpace" /></a>
-</p>
+| contributions | public repos | followers | stars | joined |
+| --- | --- | --- | --- | --- |
+| **1,057** | **14** | 1 | 1 | aug 2024 |
 
-<p align="center">
-  <a href="https://github.com/Iwanttohavegoodsleep"><img src="https://img.shields.io/badge/github-Iwanttohavegoodsleep-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=github&logoColor=76e3f4" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/jose-romualdo-bibera-41244b436"><img src="https://img.shields.io/badge/linkedin-jose--romualdo--bibera-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=linkedin&logoColor=76e3f4" alt="LinkedIn profile" /></a>
-  <a href="https://bibera.dev"><img src="https://img.shields.io/badge/portfolio-bibera.dev-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=googlechrome&logoColor=76e3f4" alt="Portfolio" /></a>
-  <a href="https://hubas.vercel.app"><img src="https://img.shields.io/badge/hubas-live_site-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=vercel&logoColor=76e3f4" alt="Hubas live site" /></a>
-</p>
+<img src="assets/top-langs.svg" width="430" alt="most used languages" />
 
-<img src="./assets/scanline.svg" width="100%" alt="" />
+## 🔗 links
 
-<table align="center">
-  <tr>
-    <td><img src="./assets/stat-contributions.svg" width="205" alt="contributions.exe — 1056 contributions in the last year" /></td>
-    <td><img src="./assets/stat-langs.svg" width="205" alt="top_langs.exe — JavaScript 56.4%, TypeScript 24.2%, C# 7.3%, Python 4.5%" /></td>
-    <td><img src="./assets/stat-status.svg" width="205" alt="status.exe — online, probably" /></td>
-    <td><img src="./assets/stat-portrait.svg" width="205" alt="portrait.exe — line-art portrait" /></td>
-  </tr>
-</table>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jose-romualdo-bibera-41244b436)
+[![Portfolio](https://img.shields.io/badge/Portfolio-bibera.dev-5B7FA6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bibera.dev)
+[![Email](https://img.shields.io/badge/Email-josebibera12345%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josebibera12345@gmail.com)
 
-<p align="center">
-  <img src="./assets/now-playing.svg" width="360" alt="now_playing.exe — nightcall by kavinsky" />
-</p>
+## ⚡ currently
 
-<img src="./assets/scanline.svg" width="100%" alt="" />
+- 🌱 open to remote roles & internships
+- 🎵 nightcall — kavinsky · 2:47 / 4:18
+- ☕ coffee & lo-fi
 
-<h3 align="center"><samp>&gt; tools i use</samp></h3>
+## 📫 contact
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cs,ts,js,c,dart,pytorch&theme=dark" height="44" alt="Python, C#, TypeScript, JavaScript, C, Dart, PyTorch" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,nextjs,flutter,sqlite,git,linux,vim&theme=dark" height="44" alt=".NET, Next.js, Flutter, SQLite, Git, Linux, Vim" />
-</p>
+<img align="right" src="assets/pic_contact.jpg" width="150" alt="sketch" />
 
-<p align="center">
-  <img src="./assets/dialog.svg" width="380" alt="Error — motivation.dll not found. have you tried sleep?" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jose-romualdo-bibera-41244b436)
+[![Portfolio](https://img.shields.io/badge/Portfolio-bibera.dev-5B7FA6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bibera.dev)
+[![Email](https://img.shields.io/badge/Email-josebibera12345%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josebibera12345@gmail.com)
 
-<p align="center">
-  <samp>"it works on my machine"<br /><sub>— every developer, ever</sub></samp>
-</p>
+josebibera12345@gmail.com — usually replies within a day
+
+<br clear="right" />
+
+---
+
+*built with coffee & too many open tabs*

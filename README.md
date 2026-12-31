@@ -1,8 +1,8 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/snowy-night-wide.png" />
-    <img src="./assets/snowy-night-wide.gif" width="100%" alt="A quiet snowy alley at night, with falling snow and warm street lamps." />
-  </picture>
+  <img src="./assets/banner.png" width="100%" alt="A quiet dark room at night: a girl at her laptop, city lights behind the window." />
+</p>
+
+<p align="center">
   <img src="./assets/handle-glow.svg" width="100%" alt="Iwanttohavegoodsleep — Python / C# / TypeScript" />
 </p>
 
@@ -16,28 +16,48 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jose-romualdo-bibera-41244b436"><img src="https://img.shields.io/badge/LinkedIn-182335?style=flat-square&amp;logo=linkedin&amp;logoColor=82dbee" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/PhilNITS-FE_passer-182335?style=flat-square&amp;labelColor=182335&amp;color=35576c" alt="PhilNITS FE passer" />
-  <a href="https://github.com/watsonjph/MangoSpace"><img src="https://img.shields.io/badge/NASA_Space_Apps-Team_MangoSpace-182335?style=flat-square&amp;labelColor=182335&amp;color=4b486d" alt="NASA Space Apps — Team MangoSpace" /></a>
+  <a href="https://www.linkedin.com/in/jose-romualdo-bibera-41244b436"><img src="https://img.shields.io/badge/LinkedIn-connect-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=linkedin&logoColor=76e3f4" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/PhilNITS-FE_passer-2b6a8a?style=flat-square&labelColor=0b0b0b" alt="PhilNITS FE passer" />
+  <a href="https://github.com/watsonjph/MangoSpace"><img src="https://img.shields.io/badge/NASA_Space_Apps-Team_MangoSpace-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=rocket&logoColor=76e3f4" alt="NASA Space Apps — Team MangoSpace" /></a>
 </p>
-
-<img src="./assets/scanline.svg" width="100%" alt="" />
-
-<h3 align="center"><samp>featured projects</samp></h3>
-
-- [**thesis-work**](https://github.com/Iwanttohavegoodsleep/thesis-work) — Undergraduate thesis code for complaint detection in Cebuano-English code-switched food-delivery reviews. Across 3,257 labeled reviews, the study reports mean macro-F1 scores of 93.42% for XLM-R, 91.80% for RoBERTa-ceb-cased, and 89.38% for TF-IDF + logistic regression.
-- [**manga-shelf**](https://github.com/Iwanttohavegoodsleep/manga-shelf) — C# and ASP.NET Core Razor Pages app that saves manga from the AniList API in SQLite and searches that collection by title, creator, or genre.
-- [**Hubas**](https://github.com/watsonjph/MangoSpace) — I contributed to Team MangoSpace’s NASA Space Apps 2026 project, which follows the 2026 wet season in Cebu and Bohol using NASA-ISRO NISAR radar data ([live site](https://hubas.vercel.app)).
-
-<img src="./assets/scanline.svg" width="100%" alt="" />
-
-<h3 align="center"><samp>tools i use</samp></h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cs,ts,js,c,dart,pytorch&amp;theme=dark" height="44" alt="Python, C#, TypeScript, JavaScript, C, Dart, PyTorch" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,nextjs,flutter,sqlite,git,linux,vim&amp;theme=dark" height="44" alt=".NET, Next.js, Flutter, SQLite, Git, Linux, Vim" />
+  <a href="https://github.com/Iwanttohavegoodsleep"><img src="https://img.shields.io/badge/github-Iwanttohavegoodsleep-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=github&logoColor=76e3f4" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/jose-romualdo-bibera-41244b436"><img src="https://img.shields.io/badge/linkedin-jose--romualdo--bibera-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=linkedin&logoColor=76e3f4" alt="LinkedIn profile" /></a>
+  <a href="https://bibera.dev"><img src="https://img.shields.io/badge/portfolio-bibera.dev-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=googlechrome&logoColor=76e3f4" alt="Portfolio" /></a>
+  <a href="https://hubas.vercel.app"><img src="https://img.shields.io/badge/hubas-live_site-2b6a8a?style=flat-square&labelColor=0b0b0b&logo=vercel&logoColor=76e3f4" alt="Hubas live site" /></a>
 </p>
 
 <img src="./assets/scanline.svg" width="100%" alt="" />
+
+<table align="center">
+  <tr>
+    <td><img src="./assets/stat-contributions.svg" width="205" alt="contributions.exe — 1056 contributions in the last year" /></td>
+    <td><img src="./assets/stat-langs.svg" width="205" alt="top_langs.exe — JavaScript 56.4%, TypeScript 24.2%, C# 7.3%, Python 4.5%" /></td>
+    <td><img src="./assets/stat-status.svg" width="205" alt="status.exe — online, probably" /></td>
+    <td><img src="./assets/stat-portrait.svg" width="205" alt="portrait.exe — line-art portrait" /></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="./assets/now-playing.svg" width="360" alt="now_playing.exe — nightcall by kavinsky" />
+</p>
+
+<img src="./assets/scanline.svg" width="100%" alt="" />
+
+<h3 align="center"><samp>&gt; tools i use</samp></h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cs,ts,js,c,dart,pytorch&theme=dark" height="44" alt="Python, C#, TypeScript, JavaScript, C, Dart, PyTorch" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,nextjs,flutter,sqlite,git,linux,vim&theme=dark" height="44" alt=".NET, Next.js, Flutter, SQLite, Git, Linux, Vim" />
+</p>
+
+<p align="center">
+  <img src="./assets/dialog.svg" width="380" alt="Error — motivation.dll not found. have you tried sleep?" />
+</p>
+
+<p align="center">
+  <samp>"it works on my machine"<br /><sub>— every developer, ever</sub></samp>
+</p>

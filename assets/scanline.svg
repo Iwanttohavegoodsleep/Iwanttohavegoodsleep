@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="30" viewBox="0 0 1000 30" role="img" aria-label="Decorative moving light">
   <defs>
     <linearGradient id="track">
-      <stop stop-color="#0d1117" stop-opacity="0"/>
-      <stop offset=".09" stop-color="#0d1117"/>
-      <stop offset=".91" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+      <stop stop-color="#0a0a0a" stop-opacity="0"/>
+      <stop offset=".09" stop-color="#0a0a0a"/>
+      <stop offset=".91" stop-color="#0a0a0a"/>
+      <stop offset="1" stop-color="#0a0a0a" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="rail" gradientUnits="userSpaceOnUse" x1="30" x2="970">
-      <stop stop-color="#49687e" stop-opacity="0"/>
-      <stop offset=".14" stop-color="#49687e"/>
-      <stop offset=".86" stop-color="#49687e"/>
-      <stop offset="1" stop-color="#49687e" stop-opacity="0"/>
+      <stop stop-color="#2b6a8a" stop-opacity="0"/>
+      <stop offset=".14" stop-color="#2b6a8a"/>
+      <stop offset=".86" stop-color="#2b6a8a"/>
+      <stop offset="1" stop-color="#2b6a8a" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="light">
       <stop stop-color="#76e3f4" stop-opacity="0"/>
       <stop offset=".66" stop-color="#76e3f4"/>
-      <stop offset=".83" stop-color="#e3faff"/>
+      <stop offset=".83" stop-color="#dff6fb"/>
       <stop offset="1" stop-color="#76e3f4" stop-opacity="0"/>
     </linearGradient>
   </defs>
@@ -27,5 +27,5 @@
     <animateTransform attributeName="transform" type="translate" values="-56 0;860 0" dur="5.6s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="5.6s" repeatCount="indefinite"/>
   </g>
-  <circle cx="500" cy="15" r="2.5" fill="#ffb86b"/>
+  <circle cx="500" cy="15" r="2.5" fill="#76e3f4"/>
 </svg>

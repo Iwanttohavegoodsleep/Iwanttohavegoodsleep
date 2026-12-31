@@ -1,65 +1,7 @@
-<div align="left">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Cutive+Mono&pause=1000&color=9DB8D9&vCenter=true&width=520&lines=hey%2C%20i%27m%20jose%3Bwelcome%20to%20my%20corner%20of%20github" />
-<img src="https://readme-typing-svg.demolab.com/?font=Cutive+Mono&pause=1000&color=5B7FA6&vCenter=true&width=520&lines=hey%2C%20i%27m%20jose%3Bwelcome%20to%20my%20corner%20of%20github" alt="hey, i'm jose — welcome to my corner of github" />
-</picture>
-</div>
+<img align="right" src="https://komarev.com/ghpvc/?username=Iwanttohavegoodsleep&color=2a5cc4&style=flat&label=profile+views" alt="profile views">
 
-**Jose Romualdo M. Bibera** · [`@Iwanttohavegoodsleep`](https://github.com/Iwanttohavegoodsleep)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hello-dark.svg"><img src="assets/profile/hello-light.svg" width="66%" alt="hey, i'm jose. welcome to my corner of github. Jose Romualdo M. Bibera, @Iwanttohavegoodsleep"></picture></p>
 
-<img align="right" src="https://komarev.com/ghpvc/?username=Iwanttohavegoodsleep&color=5B7FA6&style=for-the-badge&label=profile+views" alt="profile views" />
-
-<p>
-<img align="right" src="assets/pic_main.png" width="300" alt="sketch" />
-
-```
-jose@github
--------------------------
-🏫 CS student @ USC Cebu
-🌱 open to remote roles
-💫 JS · TS · C# · Python
-🎵 nightcall — kavinsky
-📫 josebibera12345@gmail.com
-```
-</p>
-
-<br clear="right" />
-
-## 📊 stats
-
-| contributions | public repos | followers | stars | joined |
-| --- | --- | --- | --- | --- |
-| **1,057** | **14** | 1 | 1 | aug 2024 |
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/top-langs-dark.svg" />
-<img src="assets/top-langs.svg" width="430" alt="most used languages" />
-</picture>
-
-## 🔗 links
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jose-romualdo-bibera-41244b436)
-[![Portfolio](https://img.shields.io/badge/Portfolio-bibera.dev-5B7FA6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bibera.dev)
-[![Email](https://img.shields.io/badge/Email-josebibera12345%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josebibera12345@gmail.com)
-
-## ⚡ currently
-
-- 🌱 open to remote roles & internships
-- 🎵 nightcall — kavinsky · 2:47 / 4:18
-- ☕ coffee & lo-fi
-
-## 📫 contact
-
-<img align="right" src="assets/pic_contact.png" width="150" alt="sketch" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jose-romualdo-bibera-41244b436)
-[![Portfolio](https://img.shields.io/badge/Portfolio-bibera.dev-5B7FA6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bibera.dev)
-[![Email](https://img.shields.io/badge/Email-josebibera12345%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josebibera12345@gmail.com)
-
-josebibera12345@gmail.com — usually replies within a day
-
-<br clear="right" />
-
----
-
-*built with coffee & too many open tabs*
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/about-dark.svg"><img src="assets/profile/about-light.svg" width="59%" alt="CS student at the University of San Carlos in Cebu, Philippines. Open to remote roles and internships. JavaScript, TypeScript, C#, Python. josebibera12345@gmail.com"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-dark.gif"><img src="assets/profile/scene-light.gif" width="41%" alt="moving pixel scene: a summer sky with a passing train, or a rainy Tokyo street in dark mode"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img src="assets/profile/stats-light.svg" width="50.8%" alt="1,060 contributions in the last year, 14 public repos, joined August 2024. JavaScript 56%, TypeScript 24%, C# 7%, Python 4%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/tools-dark.svg"><img src="assets/profile/tools-light.svg" width="49.1%" alt="Tools: Next.js, React, ASP.NET Core, Supabase, Postgres, SQLite, Git, GitHub, Linux"></picture><br>
+<a href="https://www.linkedin.com/in/jose-romualdo-bibera-41244b436"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/linkedin-dark.svg"><img src="assets/profile/linkedin-light.svg" width="33.3%" alt="linkedin"></picture></a><a href="https://bibera.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/portfolio-dark.svg"><img src="assets/profile/portfolio-light.svg" width="33.3%" alt="portfolio: bibera.dev"></picture></a><a href="mailto:josebibera12345@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/email-dark.svg"><img src="assets/profile/email-light.svg" width="33.3%" alt="email: josebibera12345@gmail.com"></picture></a></p>

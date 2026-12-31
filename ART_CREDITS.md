@@ -13,3 +13,11 @@ Previous banner: "Winter, Snow, Alley" by Joe Hackney (Joe_hackney) via [Pixabay
 
 ## Stat cards, now-playing & dialog
 `assets/stat-*.svg`, `assets/now-playing.svg`, `assets/dialog.svg` are original SVGs generated for this README. Contribution count (1056) and language percentages are snapshots of public repo data at build time.
+
+## Profile scenes
+Both were cropped, turned into pixel art, recoloured and animated.
+
+- `assets/profile/scene-light.gif`: [Summer sky](https://commons.wikimedia.org/wiki/File:Cumulonimbus_cloud1.jpg) by thnchiba, [CC BY 2.1 JP](https://creativecommons.org/licenses/by/2.1/jp/).
+- `assets/profile/scene-dark.gif`: [Night in Tokyo](https://commons.wikimedia.org/wiki/File:2008-06-29_Night_in_Tokyo_02.jpg) by Maksym Kozlenko, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This version is shared under the same licence.
+
+The cards in `assets/profile/` are original SVGs. The numbers on the stats card are from 31 December 2026.
